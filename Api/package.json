@@ -1,0 +1,26 @@
+{
+  "name": "nexo-central-api",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "pm2 start app.js --name nexo-central-api --watch",
+    "dev": "node --watch app.js",
+    "check": "node --check app.js && node --check src/routes/botonesRoute.js && node --check src/routes/adminRoute.js",
+    "database": "mysql -u root -p < src/database/database_portal_central.sql",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.1",
+    "pm2": "^6.0.8"
+  }
+}

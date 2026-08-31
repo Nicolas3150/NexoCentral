@@ -1,0 +1,66 @@
+.card {
+  width: 100%;
+  min-height: 150px;
+  display: grid;
+  text-decoration: none;
+  border: 1px solid #dfe4ea;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(29, 45, 76, 0.05);
+  overflow: hidden;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s,
+    border-color 0.2s;
+}
+.card:hover {
+  border-color: #aab7ef;
+  box-shadow: 0 14px 28px rgba(29, 45, 76, 0.1);
+  transform: translateY(-4px);
+}
+.button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 150px;
+  padding: 1.25rem;
+  border: 0;
+  border-radius: 18px;
+  color: #121827;
+  background: linear-gradient(145deg, #fff, #f5f7fb);
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-align: left;
+}
+.button-icon {
+  width: 30px;
+  height: 30px;
+  padding: 6px;
+  border-radius: 9px;
+  color: #667df0;
+  background: #e8edff;
+}
+.button-label {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  width: 100%;
+  gap: 1rem;
+}
+.button-label strong {
+  max-width: 190px;
+}
+.button-label svg {
+  flex: 0 0 auto;
+  color: #667df0;
+}
+.card:nth-child(3n) .button-icon,
+.card:nth-child(3n) .button-label svg {
+  color: #16b6a8;
+}
+.card:nth-child(4n) .button-icon,
+.card:nth-child(4n) .button-label svg {
+  color: #e5a41d;
+}

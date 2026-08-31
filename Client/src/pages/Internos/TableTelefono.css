@@ -1,0 +1,233 @@
+.phone-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 85% 8%,
+      rgba(102, 179, 193, 0.16),
+      transparent 28%
+    ),
+    #f7f9fc;
+  color: #121827;
+}
+
+.phone-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: auto;
+  padding: 1rem clamp(1.5rem, 7vw, 7rem) 2rem;
+  border-bottom: 1px solid #e2e7ed;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 2rem;
+  color: #697386;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #5669d8;
+}
+
+.eyebrow {
+  margin-bottom: 0.6rem;
+  color: #667085;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.phone-heading h1 {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0;
+  color: #121827;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-weight: 850;
+  letter-spacing: -0.06em;
+  text-transform: none;
+}
+
+.phone-heading h1 svg {
+  width: 28px;
+  color: #5669d8;
+}
+
+.phone-heading p:not(.eyebrow) {
+  margin: 0.8rem 0 0;
+  color: #697386;
+  line-height: 1.5;
+}
+
+/* Buscador */
+
+.container-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 500px;
+  padding: 0;
+  border-radius: 12px;
+}
+
+.container-search > svg {
+  position: absolute;
+  left: 1rem;
+  z-index: 3;
+  width: 18px;
+  color: #7b8494;
+  pointer-events: none;
+}
+
+.container-search #search {
+  width: 100%;
+  padding: 0.85rem 1rem 0.85rem 2.8rem;
+  border: 1px solid #d8dee8;
+  border-radius: 12px;
+  background: white;
+  font-size: 16px;
+}
+
+.container-search #search:focus {
+  outline: none;
+}
+
+/* Contenedor */
+
+.container-telefonos {
+  max-width: 100vw;
+  margin: auto;
+  padding: 2rem clamp(1.5rem, 7vw, 7rem) 4rem;
+}
+
+/* Tabla */
+
+.container-table {
+  padding: 1.5rem;
+  border: 1px solid #dfe4ea;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 14px 32px rgba(29, 45, 76, 0.06);
+}
+
+.rdt_Table {
+  box-shadow: none !important;
+}
+
+.rdt_TableHead {
+  color: #5669d8 !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  text-transform: uppercase;
+}
+
+.rdt_TableCell {
+  color: #465166;
+  font-size: 14px !important;
+}
+
+.container-table [id^="cell-2-"] {
+  color: #121827;
+  font-size: 18px !important;
+  font-weight: 800 !important;
+}
+
+.rdt_Pagination {
+  justify-content: center !important;
+  color: #697386 !important;
+  font-size: 14px !important;
+}
+
+/* Tablets */
+
+@media (max-width: 991.98px) {
+  .container-telefonos {
+    padding: 1rem;
+  }
+
+  .rdt_TableHead {
+    font-size: 15px !important;
+  }
+
+  .rdt_TableCell {
+    font-size: 13.5px !important;
+  }
+
+  .container-table [id^="cell-2-"] {
+    font-size: 16px !important;
+  }
+}
+
+/* Celulares */
+
+@media (max-width: 760px) {
+  .phone-heading {
+    display: block;
+  }
+
+  .container-search {
+    width: 100%;
+    margin-top: 1.8rem;
+  }
+
+  .container-telefonos {
+    padding: 1rem;
+  }
+
+  .container-table {
+    padding: 0.4rem;
+  }
+
+  .rdt_TableHead {
+    font-size: 11px !important;
+  }
+
+  .rdt_TableCell {
+    font-size: 13px !important;
+  }
+
+  .container-table [id^="cell-2-"] {
+    font-size: 15px !important;
+  }
+}
+
+/* Celulares pequeños */
+
+@media (max-width: 575.98px) {
+  .container-search #search {
+    width: 75%;
+  }
+
+  .container-table [id^="cell-1-"],
+  div[data-column-id="1"].rdt_TableCol {
+    min-width: 60vw !important;
+  }
+
+  .container-table [id^="cell-3-"],
+  .container-table [id^="cell-4-"],
+  div[data-column-id="3"].rdt_TableCol,
+  div[data-column-id="4"].rdt_TableCol {
+    min-width: 40dvw !important;
+  }
+
+  .rdt_TableHead {
+    font-size: 15px !important;
+  }
+
+  .rdt_TableCell {
+    font-size: 14.5px !important;
+  }
+
+  .container-table [id^="cell-2-"] {
+    font-size: 15.5px !important;
+  }
+}

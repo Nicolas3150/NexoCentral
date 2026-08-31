@@ -1,0 +1,66 @@
+.container-table-botones {
+  max-width: 1320px;
+  margin: auto;
+  padding: 2rem clamp(1rem, 7vw, 7rem) 4rem;
+}
+.container-botones {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding: 0;
+}
+.select-table-botones {
+  width: min(360px, 100%);
+  margin: 0 0 1rem;
+  border-color: #d8dee8;
+  border-radius: 9px;
+}
+.admin-button-name {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: #121827;
+  font-weight: 700;
+}
+.admin-button-name svg {
+  width: 21px;
+  height: 21px;
+  padding: 4px;
+  border-radius: 7px;
+  color: #5669d8;
+  background: #e8edff;
+}
+.admin-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.container-table-botones .rdt_Table {
+  border: 1px solid #dfe4ea;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.container-table-botones .rdt_TableHead {
+  color: #5669d8;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.container-table-botones .rdt_TableCell {
+  color: #596579;
+  font-size: 0.85rem;
+}
+.container-table-botones .btn {
+  border-radius: 7px;
+}
+@media (max-width: 600px) {
+  .container-botones {
+    align-items: stretch;
+    flex-direction: column-reverse;
+  }
+  .select-table-botones {
+    width: 100%;
+  }
+}

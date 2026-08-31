@@ -1,0 +1,134 @@
+.icon-picker {
+  padding: 0.85rem;
+  border: 1px solid #dfe4ea;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+.icon-picker-selected {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 0.8rem;
+  padding: 0.65rem;
+  border-radius: 9px;
+  background: white;
+}
+.icon-picker-selected > span:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.icon-picker-selected small {
+  color: #8791a5;
+  font-size: 0.7rem;
+}
+.icon-picker-selected strong {
+  color: #121827;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.icon-picker-preview {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  color: #5669d8;
+  background: #e8edff;
+}
+.icon-picker-preview svg {
+  width: 20px;
+}
+.icon-picker-filters {
+  display: flex;
+  gap: 0.35rem;
+  margin-bottom: 0.65rem;
+  overflow-x: auto;
+}
+.icon-picker-filters button {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #d8dee8;
+  border-radius: 7px;
+  color: #697386;
+  background: white;
+  font: inherit;
+  font-size: 0.7rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.icon-picker-filters button.active {
+  border-color: #aab7ef;
+  color: #5669d8;
+  background: #eef1ff;
+}
+.icon-picker-search {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #d8dee8;
+  border-radius: 8px;
+  background: white;
+  color: #7b8494;
+}
+.icon-picker-search svg {
+  width: 15px;
+}
+.icon-picker-search input {
+  min-width: 0;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 0.78rem;
+}
+.icon-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 0.4rem;
+  max-height: 180px;
+  margin-top: 0.65rem;
+  padding-right: 0.2rem;
+  overflow-y: auto;
+}
+.icon-picker-grid button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 32px;
+  aspect-ratio: 1;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: #697386;
+  background: white;
+  cursor: pointer;
+}
+.icon-picker-grid button:hover,
+.icon-picker-grid button.selected {
+  border-color: #aab7ef;
+  color: #5669d8;
+  background: #eef1ff;
+}
+.icon-picker-grid svg {
+  width: 17px;
+}
+.icon-picker-grid .icon-picker-check {
+  position: absolute;
+  right: 1px;
+  bottom: 1px;
+  width: 10px;
+  color: #16b6a8;
+}
+.icon-picker-empty {
+  margin: 0.8rem 0 0.2rem;
+  color: #8791a5;
+  font-size: 0.75rem;
+  text-align: center;
+}
+@media (max-width: 500px) {
+  .icon-picker-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}

@@ -1,0 +1,46 @@
+.admin-page {
+  min-height: 100vh;
+  background: #f7f9fc;
+  color: #121827;
+}
+.admin-heading {
+  padding: 3rem clamp(1.5rem, 7vw, 7rem) 2rem;
+  border-bottom: 1px solid #e2e7ed;
+}
+.admin-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 2rem;
+  color: #697386;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.admin-back-link:hover {
+  color: #5669d8;
+}
+.admin-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.6rem;
+  color: #667085;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.admin-eyebrow svg {
+  width: 14px;
+  color: #5669d8;
+}
+.admin-heading h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  letter-spacing: -0.06em;
+}
+.admin-heading p:last-child {
+  margin: 0.8rem 0 0;
+  color: #697386;
+}

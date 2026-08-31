@@ -1,0 +1,47 @@
+services:
+  db:
+    image: mysql:8.0
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: portal_central
+    volumes:
+      - db_data:/var/lib/mysql
+      # Este script se ejecuta UNA sola vez, la primera vez que se crea
+      # el volumen de MySQL, y carga las tablas y los datos ficticios.
+      - ./Api/src/database/database_portal_central.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: ./Api
+    restart: unless-stopped
+    env_file:
+      - ./Api/.env
+    environment:
+      # Estas variables pisan lo que tengas en .env, porque dentro de
+      # Docker la base no está en "localhost" sino en el contenedor "db".
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_DATABASE: portal_central
+      DB_USERNAME: root
+      DB_PASSWORD: root
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+
+  client:
+    build: ./Client
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "5500:80"
+
+volumes:
+  db_data:

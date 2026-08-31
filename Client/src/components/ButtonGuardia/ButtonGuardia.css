@@ -1,0 +1,43 @@
+.button-guardia {
+  position: fixed;
+  z-index: 999;
+  right: 2rem;
+  bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.75rem 1rem;
+  border: 0;
+  border-radius: 10px;
+  color: #17233d;
+  background: #a6e8db;
+  box-shadow: 0 8px 20px rgba(29, 45, 76, 0.16);
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+.button-guardia:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(29, 45, 76, 0.2);
+}
+
+.button-guardia svg {
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+}
+
+.button-guardia-text {
+  white-space: nowrap;
+}
+
+/* En móvil, mostrar mensaje si el span está visible (controlado por JS) */
+@media (max-width: 575.98px) {
+  .button-guardia {
+    right: 1rem;
+    bottom: 1rem;
+  }
+}
